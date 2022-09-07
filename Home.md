@@ -1,1 +1,1 @@
-Welcome to the SamplePowerShellScripts wiki!
+Welcome to the Sample PowerShell Scripts wiki.
